@@ -7,10 +7,10 @@ scripts with atproto. bXiv is not affiliated with arXiv.
 
 ## Setup
 
-* Install atproto, pandas, ratelimit, nameparser, feedparser, and beautifulsoup4. 
+* Install atproto, pandas, ratelimit, nameparser, and feedparser.
 
 	```
-	% pip3 install atproto pandas ratelimit nameparser feedparser beautifulsoup4
+	% pip3 install atproto pandas ratelimit nameparser feedparser
 	```
 
 * Let bXiv.py be executable.
